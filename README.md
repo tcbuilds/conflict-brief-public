@@ -98,8 +98,24 @@ Military-tactical aesthetic with:
 - Compressed HTML output
 - Image hosting on R2 with CDN delivery
 
+## Other Projects
+
+| Project | Description |
+|---------|-------------|
+| [Best4That](https://best4that.com) | AI-powered product recommendations |
+| [Voices of the Bible](https://voicesofthebible.app) | Biblical RAG chatbot with 40+ personas |
+| [MechanicGPT](https://mechanicgpt.com) | AI automotive diagnostics |
+| [Can I Take This](https://canitakethis.com) | Drug & supplement interaction checker |
+| [Golden Horizons](https://goldenhorizons.io) | AI consulting studio |
+| [Hunter Passport](https://hunterpassport.app) | Digital hunting license wallet |
+| [Phireso](https://phireso.com) | AI photo transformation studio |
+
 ## License
 
 All content and source code is proprietary. This repository exists as a project overview.
 
 Copyright 2025-2026 ConflictBrief.com. All rights reserved.
+
+---
+
+Built by [tcbuilds](https://github.com/tcbuilds) | [Golden Horizons Studio](https://goldenhorizons.io)
